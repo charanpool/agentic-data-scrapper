@@ -1,0 +1,8 @@
+playwright
+beautifulsoup4
+pydantic
+openai
+python-dotenv
+html2text
+tiktoken
+instructor
